@@ -57,6 +57,7 @@
 - Ahrefs وSemrush للبحث والكلمات المفتاحية.
 - TikTok Creative Center لاتجاهات المحتوى والإعلانات.
 - Canva وFigma وCapCut للتصميم؛ Metricool وBuffer للجدولة والقياس.
+- خادم MCP رسمي من Google لـ GA4 (`googleanalytics/google-analytics-mcp`): استعلام مباشر عن تقارير GA4 عبر وكيل ذكاء اصطناعي بدل التصدير اليدوي — تجريبي، يحتاج ربط حساب Google Cloud ومراجعة صلاحيات.
 
 ## أدوات إضافية تستحق الإضافة
 DuckDB وPolars لتسريع التحليل؛ dbt لتنظيم SQL؛ Great Expectations لفحوص الجودة؛ Langfuse لتتبع الوكلاء والتكلفة؛ LiteLLM لتوحيد النماذج؛ Playwright لاختبار الواجهات؛ Sentry لرصد الأخطاء؛ Zotero وOpenAlex للبحث العلمي؛ PostgreSQL وSupabase كأساس لتطبيق HR؛ Metabase للوحات داخلية.

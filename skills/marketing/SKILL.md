@@ -15,3 +15,7 @@ description: تخطيط التسويق والمحتوى وتحليل الجمه�
 
 ## أدوات
 Google Trends، Search Console، GA4، Looker Studio، Ahrefs، Semrush، Meta Ads Manager، TikTok Creative Center، Canva، Figma، CapCut، Buffer، Metricool.
+
+## مراجع خارجية (للاطلاع فقط، لا نسخ حرفي)
+- خادم MCP رسمي من Google لتحليلات GA4 (`googleanalytics/google-analytics-mcp`، يُنشر أيضاً كحزمة `analytics-mcp`): يتيح لوكيل ذكاء اصطناعي الاستعلام المباشر عن تقارير GA4 (run_report, run_funnel_report, get_property_details وغيرها) عبر MCP بدل التصدير اليدوي. المستودع يصف نفسه بأنه "تجريبي" (experimental)، أول إصدار علني رُصد منتصف 2025 وآخر إصدار (v0.7.0) في يوليو 2026 — ليس جديداً هذا الأسبوع لكنه غير موثق سابقاً في كتالوجنا رغم أن GA4 نفسها مذكورة أصلاً كأداة أعلاه. رُصد ووُثّق بتاريخ 2026-12-03 (انظر `skills/تحديثات_يومية.md`). يتطلب ربط حساب Google Cloud ومفاتيح API فعلية؛ لا تُفعَّل دون تفويض ومراجعة صلاحيات القراءة فقط.
+  - https://github.com/googleanalytics/google-analytics-mcp
