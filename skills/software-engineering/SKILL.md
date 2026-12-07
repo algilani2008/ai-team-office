@@ -17,3 +17,7 @@ description: تطوير تطبيقات ويب وواجهات API وقواعد ب
 GitHub، GitHub Actions، VS Code، Cursor، Codex، Claude Code، Playwright، Vitest، Pytest، Docker، Postgres، Supabase، Firebase، Vercel، Netlify، Cloudflare، Sentry.
 
 لا تقل إن التطبيق يعمل قبل تشغيله أو اختباره. ميّز بين الكود المقترح والنتيجة المتحققة واذكر الاختبارات غير المنفذة.
+
+## مراجع خارجية (للاطلاع فقط، لا تثبيت دون مراجعة)
+- خادم MCP مجتمعي `mcp-repo-graph`: يُشغَّل محلياً ويعطي مساعد البرمجة خريطة بنيوية لمستودع كود (استيرادات، تصديرات، تراتب الأصناف، رسوم بيانية لاستدعاء الدوال) بدل قراءة الملفات واحداً تلو الآخر. ذُكر في نشرة CuratedMCP الأسبوعية (أسبوع 2026-W24) كأداة مجانية جديدة. لم يُفحص كوداً ولم يُثبَّت؛ مرجع يستحق تجربة لاحقة إن احتجنا تحليل مستودع كبير بسرعة. رُصد بتاريخ 2026-12-07 (انظر `skills/تحديثات_يومية.md`).
+  - https://dev.to/curatedmcp/mcp-ecosystem-week-24-why-your-allowlist-needs-to-account-for-cross-ide-policy-drift-1gcj
