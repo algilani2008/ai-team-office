@@ -16,6 +16,10 @@ description: تطوير تطبيقات ويب وواجهات API وقواعد ب
 ## أدوات
 GitHub، GitHub Actions، VS Code، Cursor، Codex، Claude Code، Playwright، Vitest، Pytest، Docker، Postgres، Supabase، Firebase، Vercel، Netlify، Cloudflare، Sentry.
 
+## مراجع خارجية (للاطلاع فقط، لا تثبيت أو نسخ كود تلقائي)
+- خادم `mcp-server-github-actions` (مجتمعي، `ka1ss3r23`): يمنح وكيل الذكاء الاصطناعي عبر MCP وصولاً مباشراً لـ GitHub Actions — عرض تشغيلات الـworkflow، قراءة السجلات، إعادة تشغيل المهام الفاشلة، وإلغاء التشغيلات الجارية. يسد فجوة تشغيلية فوق مرجع GitHub Actions العام الموجود أصلاً أعلاه (الوصول العام للخدمة مقابل أداة MCP جاهزة لوكيل برمجي). أداة مجتمعية غير رسمية — تحتاج مراجعة أمنية/صلاحيات قبل أي ربط فعلي (قواعد الحد الأدنى من الصلاحيات في `skills/ai-agents-mcp/SKILL.md`). رُصد بتاريخ 2026-12-09 (انظر `skills/تحديثات_يومية.md`).
+  - https://github.com/ka1ss3r23/mcp-server-github-actions
+
 لا تقل إن التطبيق يعمل قبل تشغيله أو اختباره. ميّز بين الكود المقترح والنتيجة المتحققة واذكر الاختبارات غير المنفذة.
 
 ## مراجع خارجية (للاطلاع فقط، لا تثبيت دون مراجعة)
