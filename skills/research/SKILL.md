@@ -15,3 +15,7 @@ description: بحث موثق ومقارن والتحقق من الادعاءات
 
 ## أدوات
 Google Scholar، Semantic Scholar، Crossref، arXiv، OpenAlex، صفحات الجهات الرسمية، GitHub، Zotero. استخدم محركات البحث للاستكشاف لا بديلاً عن المصدر الأصلي.
+
+## مراجع خارجية (للاطلاع فقط، لا نسخ حرفي)
+- `Marker-Inc-Korea/AutoRAG` (موثّق بالتفصيل في `skills/data-analytics/SKILL.md`): رغم أنه إطار AutoML لخطوط RAG، وظيفته الأساسية تقييم جودة الاسترجاع والإجابة (retrieval/answer evaluation) على بيانات فعلية — زاوية تحقق مفيدة عند بناء نظام بحث داخلي يعتمد نماذج لغوية ونحتاج قياس دقته بدل الثقة العمياء بمخرجاته. رُصد بتاريخ 2026-12-12 (انظر `skills/تحديثات_يومية.md`).
+  - https://github.com/Marker-Inc-Korea/AutoRAG
