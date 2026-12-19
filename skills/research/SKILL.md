@@ -19,3 +19,5 @@ Google Scholar، Semantic Scholar، Crossref، arXiv، OpenAlex، صفحات ا�
 ## مراجع خارجية (للاطلاع فقط، لا نسخ حرفي)
 - `Marker-Inc-Korea/AutoRAG` (موثّق بالتفصيل في `skills/data-analytics/SKILL.md`): رغم أنه إطار AutoML لخطوط RAG، وظيفته الأساسية تقييم جودة الاسترجاع والإجابة (retrieval/answer evaluation) على بيانات فعلية — زاوية تحقق مفيدة عند بناء نظام بحث داخلي يعتمد نماذج لغوية ونحتاج قياس دقته بدل الثقة العمياء بمخرجاته. رُصد بتاريخ 2026-12-12 (انظر `skills/تحديثات_يومية.md`).
   - https://github.com/Marker-Inc-Korea/AutoRAG
+- `Realfromburst/multiple-search-engine-mcp` (رُصد 2026-12-19): خادم MCP يوحّد الاستعلام عبر عدة محركات بحث (Google وTavily وDuckDuckGo وBrave) مع تراجع تلقائي (automatic fallback) عند فشل أو نفاد حصة مزوّد. **الفائدة المحتملة هنا:** تقليل الاعتماد على محرك بحث واحد عند التحقق من مصادر متعددة (الخطوة 4 أعلاه)، خصوصاً عند انقطاع أو تقييد أحد المزودين. لم يُثبّت ولم يُفحص كوده؛ مرجع اطلاع فقط حتى وجود حاجة فعلية وتدقيق أمني للمفاتيح/الصلاحيات قبل أي استخدام. انظر `skills/تحديثات_يومية.md`.
+  - https://github.com/Realfromburst/multiple-search-engine-mcp
